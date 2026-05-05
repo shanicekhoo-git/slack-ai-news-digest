@@ -1,0 +1,46 @@
+{
+  "sources": {
+    "lenny": {
+      "type": "youtube",
+      "name": "Lenny's Podcast",
+      "youtube_channel_id": "UC6t1O76G0jYXOAoYCm153dA"
+    },
+    "how_i_ai": {
+      "type": "youtube",
+      "name": "How I AI (Clare Vo)",
+      "channel_id": "UCRYY7IEbkHLH_ScJCu9eWDQ"
+    },
+    "aakash": {
+      "type": "youtube",
+      "name": "Aakash Gupta — How I Grow",
+      "channel_id": "UCsHBhXybRz2CCfpU0hWp7ow"
+    }
+  },
+  "slack": {
+    "channel": "#your-channel-name",
+    "channel_id": null
+  },
+  "categories": [
+    "AI × Product/Eng/Design/Data",
+    "AI × Marketing",
+    "New AI tools worth trying",
+    "Model updates",
+    "Big player moves",
+    "Autonomous agents",
+    "Frontier / superintelligence"
+  ],
+  "relevance": {
+    "topics": [
+      "Your company product (business strategy, marketplace, growth)",
+      "AI in product (AI features shipped to customers)",
+      "Product management (discovery, delivery, prioritization, working with AI as a PM)",
+      "Growth & experimentation (A/B testing, conversion, retention, monetization)",
+      "Engineering & platform (technical decisions affecting product velocity and quality)",
+      "Design & UX (user research, interaction design, accessibility)",
+      "Data & analytics (metrics, attribution, decision-making with data)"
+    ],
+    "project_folders": []
+  },
+  "transcript_char_limit": 120000,
+  "lookback_days_on_first_run": 14
+}
